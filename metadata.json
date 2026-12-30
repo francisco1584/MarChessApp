@@ -1,0 +1,6 @@
+{
+  "name": "MarChessApp",
+  "description": "Aplicación de ajedrez offline-first con tablero 3D PBR, respaldo 2D accesible, motor de análisis local, 12 arquetipos de bots, entrenador interactivo y revisión post-partida de 12 clasificaciones.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
